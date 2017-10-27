@@ -15,11 +15,11 @@
 ```
 
 ### Documentation
-* Checkout the readme file.
+* Checkout the readme file within the repository.
 
 ### Contribution
 * Feel free to report [new Issues](https://github.com/openbase/jeoparnaire/issues/new)!
 * If you are developer and you want to contribute to BCozy
-    * Fork BCozy apply your features or fixes and create pull requests.
+    * Fork Jeoparnaire apply your features or fixes and create pull requests.
     * For long term contribution just apply for an openbase membership via support@openbase.org
 
