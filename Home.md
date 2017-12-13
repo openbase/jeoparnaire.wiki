@@ -10,7 +10,7 @@
 <dependency>
     <groupId>org.openbase</groupId>
     <artifactId>jeoparnaire</artifactId>
-    <version>[1.0,1.1-SNAPSHOT)</version>
+    <version>[1.0,1.1-alpha)</version>
 </dependency>
 ```
 
